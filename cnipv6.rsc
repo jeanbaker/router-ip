@@ -2259,7 +2259,6 @@ add address=2406:840:980d::/48 list=CNIP
 add address=2406:840:980e::/47 list=CNIP
 add address=2406:840:9811::/48 list=CNIP
 add address=2406:840:9812::/47 list=CNIP
-add address=2406:840:9814::/46 list=CNIP
 add address=2406:840:9818::/47 list=CNIP
 add address=2406:840:981b::/48 list=CNIP
 add address=2406:840:9820::/43 list=CNIP
@@ -2309,7 +2308,9 @@ add address=2406:840:e0ce::/48 list=CNIP
 add address=2406:840:e0d0::/44 list=CNIP
 add address=2406:840:e0e4::/48 list=CNIP
 add address=2406:840:e0e6::/47 list=CNIP
-add address=2406:840:e0e8::/45 list=CNIP
+add address=2406:840:e0e9::/48 list=CNIP
+add address=2406:840:e0ea::/47 list=CNIP
+add address=2406:840:e0ec::/46 list=CNIP
 add address=2406:840:e0f0::/44 list=CNIP
 add address=2406:840:e100::/45 list=CNIP
 add address=2406:840:e108::/46 list=CNIP
@@ -2641,7 +2642,8 @@ add address=2406:840:feee::/47 list=CNIP
 add address=2406:840:feff::/48 list=CNIP
 add address=2406:840:ff20::/43 list=CNIP
 add address=2406:840:ff40::/42 list=CNIP
-add address=2406:840:ff80::/41 list=CNIP
+add address=2406:840:ffa0::/43 list=CNIP
+add address=2406:840:ffc0::/42 list=CNIP
 add address=2406:880::/32 list=CNIP
 add address=2406:8c0::/32 list=CNIP
 add address=2406:d80::/32 list=CNIP
