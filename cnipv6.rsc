@@ -2003,7 +2003,6 @@ add address=2406:840:550::/44 list=CNIP
 add address=2406:840:560::/43 list=CNIP
 add address=2406:840:580::/41 list=CNIP
 add address=2406:840:600::/41 list=CNIP
-add address=2406:840:681::/48 list=CNIP
 add address=2406:840:682::/47 list=CNIP
 add address=2406:840:684::/46 list=CNIP
 add address=2406:840:688::/45 list=CNIP
@@ -2479,13 +2478,7 @@ add address=2406:840:f500::/40 list=CNIP
 add address=2406:840:f600::/42 list=CNIP
 add address=2406:840:f640::/43 list=CNIP
 add address=2406:840:f670::/44 list=CNIP
-add address=2406:840:f680::/47 list=CNIP
-add address=2406:840:f682::/48 list=CNIP
-add address=2406:840:f684::/46 list=CNIP
-add address=2406:840:f688::/45 list=CNIP
-add address=2406:840:f690::/44 list=CNIP
-add address=2406:840:f6a0::/43 list=CNIP
-add address=2406:840:f6c0::/42 list=CNIP
+add address=2406:840:f680::/41 list=CNIP
 add address=2406:840:f700::/40 list=CNIP
 add address=2406:840:f800::/42 list=CNIP
 add address=2406:840:f840::/43 list=CNIP
