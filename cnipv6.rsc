@@ -31,6 +31,7 @@ add address=2001:dc7:4000::/34 list=CNIP
 add address=2001:dc7:8000::/33 list=CNIP
 add address=2001:dd8:1::/48 list=CNIP
 add address=2001:dd9::/48 list=CNIP
+add address=2001:df1:2b40::/48 list=CNIP
 add address=2001:df5:7800::/48 list=CNIP
 add address=2001:4510:400::/40 list=CNIP
 add address=2001:4510:1480::/41 list=CNIP
@@ -353,7 +354,6 @@ add address=2404:c940::/48 list=CNIP
 add address=2404:e280::/47 list=CNIP
 add address=2404:e8c0::/32 list=CNIP
 add address=2404:eb80::/48 list=CNIP
-add address=2404:f4c0:f000::/44 list=CNIP
 add address=2405:80:10::/48 list=CNIP
 add address=2405:80:13::/48 list=CNIP
 add address=2405:6c0:1::/48 list=CNIP
@@ -1275,9 +1275,7 @@ add address=2a04:f580:9260::/48 list=CNIP
 add address=2a04:f580:9270::/48 list=CNIP
 add address=2a04:f580:9280::/48 list=CNIP
 add address=2a04:f580:9290::/48 list=CNIP
-add address=2a05:1085::/32 list=CNIP
 add address=2a06:9801:20::/48 list=CNIP
-add address=2a0c:b641:573::/48 list=CNIP
 add address=2a0e:aa06:49f::/48 list=CNIP
 add address=2a0e:b107:740::/44 list=CNIP
 add address=2c0f:f7a8:8011::/48 list=CNIP
