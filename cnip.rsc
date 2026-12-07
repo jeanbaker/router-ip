@@ -2015,10 +2015,6 @@ add address=117.128.0.0/14 list=CNIP
 add address=117.132.0.0/15 list=CNIP
 add address=117.134.0.0/17 list=CNIP
 add address=117.134.128.0/18 list=CNIP
-add address=117.134.198.0/23 list=CNIP
-add address=117.134.203.0/24 list=CNIP
-add address=117.134.204.0/23 list=CNIP
-add address=117.134.208.0/23 list=CNIP
 add address=117.134.212.0/23 list=CNIP
 add address=117.134.218.0/23 list=CNIP
 add address=117.134.222.0/23 list=CNIP
