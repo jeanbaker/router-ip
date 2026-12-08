@@ -315,6 +315,7 @@ add address=2404:bc0:4620::/44 list=CNIP
 add address=2404:bc0:4f00::/43 list=CNIP
 add address=2404:1c80::/32 list=CNIP
 add address=2404:3700::/48 list=CNIP
+add address=2404:4540::/48 list=CNIP
 add address=2404:4dc0::/32 list=CNIP
 add address=2404:6380::/48 list=CNIP
 add address=2404:6380:1000::/48 list=CNIP
