@@ -264,7 +264,8 @@ add address=43.230.222.0/23 list=CNIP
 add address=43.231.32.0/22 list=CNIP
 add address=43.231.41.0/24 list=CNIP
 add address=43.231.46.0/23 list=CNIP
-add address=43.231.96.0/22 list=CNIP
+add address=43.231.96.0/24 list=CNIP
+add address=43.231.99.0/24 list=CNIP
 add address=43.231.103.0/24 list=CNIP
 add address=43.231.144.0/20 list=CNIP
 add address=43.231.160.0/21 list=CNIP
@@ -708,7 +709,6 @@ add address=81.173.20.0/22 list=CNIP
 add address=81.173.28.0/24 list=CNIP
 add address=82.156.0.0/15 list=CNIP
 add address=94.191.0.0/17 list=CNIP
-add address=95.82.8.0/23 list=CNIP
 add address=101.1.0.0/22 list=CNIP
 add address=101.2.172.0/22 list=CNIP
 add address=101.4.0.0/14 list=CNIP
@@ -1543,7 +1543,6 @@ add address=110.40.16.0/24 list=CNIP
 add address=110.40.128.0/17 list=CNIP
 add address=110.41.0.0/16 list=CNIP
 add address=110.42.0.0/20 list=CNIP
-add address=110.42.16.0/24 list=CNIP
 add address=110.42.18.0/23 list=CNIP
 add address=110.42.20.0/22 list=CNIP
 add address=110.42.24.0/21 list=CNIP
@@ -2933,7 +2932,6 @@ add address=175.186.0.0/15 list=CNIP
 add address=175.188.188.0/22 list=CNIP
 add address=175.190.24.0/21 list=CNIP
 add address=175.190.126.0/23 list=CNIP
-add address=178.236.38.0/23 list=CNIP
 add address=180.76.16.0/20 list=CNIP
 add address=180.76.32.0/19 list=CNIP
 add address=180.76.64.0/18 list=CNIP
@@ -3063,7 +3061,7 @@ add address=193.119.17.0/24 list=CNIP
 add address=193.119.19.0/24 list=CNIP
 add address=193.119.20.0/23 list=CNIP
 add address=193.119.22.0/24 list=CNIP
-add address=193.119.25.0/24 list=CNIP
+add address=193.119.24.0/23 list=CNIP
 add address=193.119.28.0/23 list=CNIP
 add address=193.119.30.0/24 list=CNIP
 add address=194.138.202.0/23 list=CNIP
@@ -3846,8 +3844,7 @@ add address=218.240.176.0/20 list=CNIP
 add address=218.241.16.0/21 list=CNIP
 add address=218.241.24.0/22 list=CNIP
 add address=218.241.96.0/20 list=CNIP
-add address=218.241.113.0/24 list=CNIP
-add address=218.241.114.0/23 list=CNIP
+add address=218.241.112.0/22 list=CNIP
 add address=218.241.116.0/23 list=CNIP
 add address=218.241.118.0/24 list=CNIP
 add address=218.241.121.0/24 list=CNIP
@@ -4090,9 +4087,7 @@ add address=223.122.18.0/23 list=CNIP
 add address=223.122.20.0/22 list=CNIP
 add address=223.122.26.0/23 list=CNIP
 add address=223.122.29.0/24 list=CNIP
-add address=223.123.176.0/22 list=CNIP
-add address=223.123.180.0/23 list=CNIP
-add address=223.123.182.0/24 list=CNIP
+add address=223.123.176.0/21 list=CNIP
 add address=223.123.198.0/23 list=CNIP
 add address=223.123.206.0/23 list=CNIP
 add address=223.123.208.0/20 list=CNIP
