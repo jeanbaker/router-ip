@@ -454,7 +454,6 @@ add address=2408:4004::/30 list=CNIP
 add address=2408:4008::/29 list=CNIP
 add address=2408:4010::/30 list=CNIP
 add address=2408:4014::/31 list=CNIP
-add address=2408:4016:1::/48 list=CNIP
 add address=2408:4016:2::/47 list=CNIP
 add address=2408:4016:4::/46 list=CNIP
 add address=2408:4016:8::/45 list=CNIP
@@ -1154,7 +1153,6 @@ add address=240a:a024::/31 list=CNIP
 add address=240a:a026::/32 list=CNIP
 add address=240a:a027:1::/48 list=CNIP
 add address=240a:a027:2::/47 list=CNIP
-add address=240a:a027:190::/48 list=CNIP
 add address=240a:a031::/32 list=CNIP
 add address=240a:a032::/31 list=CNIP
 add address=240a:a034::/30 list=CNIP
