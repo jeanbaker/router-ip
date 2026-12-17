@@ -61,6 +61,7 @@ add address=2400:7fc0:a000::/36 list=CNIP
 add address=2400:7fc0:bb00::/40 list=CNIP
 add address=2400:7fc0:c000::/36 list=CNIP
 add address=2400:8200::/32 list=CNIP
+add address=2400:89c0:1013::/48 list=CNIP
 add address=2400:89c0:1050::/46 list=CNIP
 add address=2400:89c0:1130::/44 list=CNIP
 add address=2400:89c0:1150::/48 list=CNIP
@@ -107,6 +108,7 @@ add address=2400:a860:1::/48 list=CNIP
 add address=2400:a860:2::/47 list=CNIP
 add address=2400:a860:4::/46 list=CNIP
 add address=2400:a860:8::/47 list=CNIP
+add address=2400:a860:a::/48 list=CNIP
 add address=2400:a980::/29 list=CNIP
 add address=2400:ae00:1981::/48 list=CNIP
 add address=2400:b200::/32 list=CNIP
