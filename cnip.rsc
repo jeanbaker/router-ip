@@ -3618,6 +3618,7 @@ add address=211.102.128.0/21 list=CNIP
 add address=211.102.144.0/21 list=CNIP
 add address=211.102.156.0/22 list=CNIP
 add address=211.102.160.0/20 list=CNIP
+add address=211.102.188.0/22 list=CNIP
 add address=211.102.192.0/23 list=CNIP
 add address=211.102.208.0/20 list=CNIP
 add address=211.102.240.0/21 list=CNIP
