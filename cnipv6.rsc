@@ -1020,6 +1020,7 @@ add address=2408:8a00:c000::/36 list=CNIP
 add address=2408:8a00:d000::/37 list=CNIP
 add address=2408:8a00:e000::/35 list=CNIP
 add address=2408:8a01::/36 list=CNIP
+add address=2408:8a01:a0ff::/48 list=CNIP
 add address=2408:8a02:b110::/44 list=CNIP
 add address=2408:8a02:b120::/44 list=CNIP
 add address=2408:8a03:ef00::/40 list=CNIP
