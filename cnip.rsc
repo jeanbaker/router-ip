@@ -1572,7 +1572,7 @@ add address=110.173.192.0/19 list=CNIP
 add address=110.176.0.0/12 list=CNIP
 add address=110.199.0.0/16 list=CNIP
 add address=110.203.0.0/23 list=CNIP
-add address=110.211.0.0/23 list=CNIP
+add address=110.211.0.0/22 list=CNIP
 add address=110.218.0.0/15 list=CNIP
 add address=110.228.0.0/14 list=CNIP
 add address=110.236.0.0/15 list=CNIP

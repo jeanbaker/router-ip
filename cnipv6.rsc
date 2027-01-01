@@ -128,7 +128,6 @@ add address=2400:f720::/32 list=CNIP
 add address=2400:fe00::/32 list=CNIP
 add address=2401:800::/32 list=CNIP
 add address=2401:1160::/32 list=CNIP
-add address=2401:1200::/48 list=CNIP
 add address=2401:1320::/32 list=CNIP
 add address=2401:18ef:1000::/44 list=CNIP
 add address=2401:1d40::/32 list=CNIP
@@ -1175,7 +1174,15 @@ add address=240a:a038::/29 list=CNIP
 add address=240a:a040::/26 list=CNIP
 add address=240a:a080::/25 list=CNIP
 add address=240a:a100::/24 list=CNIP
-add address=240a:a200::/23 list=CNIP
+add address=240a:a200::/24 list=CNIP
+add address=240a:a300::/26 list=CNIP
+add address=240a:a340::/31 list=CNIP
+add address=240a:a342::/32 list=CNIP
+add address=240a:a344::/30 list=CNIP
+add address=240a:a348::/29 list=CNIP
+add address=240a:a350::/28 list=CNIP
+add address=240a:a360::/27 list=CNIP
+add address=240a:a380::/25 list=CNIP
 add address=240a:a400::/22 list=CNIP
 add address=240a:a800::/31 list=CNIP
 add address=240a:a804::/31 list=CNIP
